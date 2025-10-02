@@ -59,7 +59,7 @@ warnings.filterwarnings("ignore")
 
 class ExperimentSTT:
     def __init__(self):
-        self.audio_dir = "/Users/hosung/Documents/05_글나무/한국어 샘플 오디오"
+        self.audio_dir = "./audio_files"  # 오디오 파일 디렉토리
         self.output_file = "{exp_dir}/results.csv"
         
         # 실험 설정
@@ -196,7 +196,7 @@ class ExperimentSTT:
         # 검수 데이터 포함하여 결과 저장
         # 원본 CSV에서 검수 데이터 가져오기
         try:
-            original_df = pd.read_csv("/Users/hosung/Documents/05_글나무/초고정밀_STT_결과.csv")
+            original_df = pd.read_csv("./reference_data.csv")
             reference_dict = dict(zip(original_df['파일명'], original_df['검수']))
         except:
             reference_dict = {{}}

@@ -1,4 +1,4 @@
-# 한국어 STT 전사 프로젝트
+# Korean Speech-to-Text Transcription Project
 
 ## 프로젝트 개요
 
@@ -14,18 +14,12 @@
 ## 프로젝트 구조
 
 ```
-05_글나무/
+korean-stt-project/
 ├── README.md                           # 프로젝트 개요
 ├── requirements.txt                    # Python 의존성
-├── 가이드라인.md                       # 전사 규칙 및 가이드라인
-├── STT_모델_실험_기록.md              # 모델 실험 기록
 ├── ultra_precision_stt.py             # 최종 STT 스크립트
 ├── score_results.py                   # 자동 채점 스크립트
 ├── run_experiment.py                  # 실험 실행 스크립트
-├── 초고정밀_STT_결과.csv              # 기준선 전사 결과
-├── 초고정밀_STT_결과_scored.csv       # 채점된 기준선 결과
-├── 국어 발화 전사 샘플테스트_251002.xlsx  # 원본 엑셀 파일
-├── 한국어 샘플 오디오/                # 오디오 파일들 (20개)
 ├── experiments/                       # 실험 결과 저장소
 │   ├── exp-20251003-002219/          # 최소 설정 실험
 │   ├── exp-20251003-002438/          # Large-v3 실험

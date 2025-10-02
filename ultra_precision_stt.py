@@ -15,8 +15,8 @@ warnings.filterwarnings("ignore")
 
 class UltraPrecisionSTT:
     def __init__(self):
-        self.audio_dir = "/Users/hosung/Documents/05_글나무/한국어 샘플 오디오"
-        self.excel_path = "/Users/hosung/Documents/05_글나무/국어 발화 전사 샘플테스트_251002.xlsx"
+        self.audio_dir = "./audio_files"  # 오디오 파일 디렉토리
+        self.excel_path = "./sample_data.xlsx"  # 샘플 데이터 파일
         
         # Whisper medium 모델 초기화 (large-v3는 일부 파일에서 과도한 복잡성 문제)
         print("Whisper medium 모델 로딩 중...")
